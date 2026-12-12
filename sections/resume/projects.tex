@@ -1,6 +1,16 @@
 \begin{center}
     \textbf{Projects}
 \end{center}
+\textbf{Knowledge World Model (KWM)}, Independent Research \hfill 2026 -- Present\\
+\href{https://andrewmasker.com/projects/knowledge_world_model/}{Project page} \quad\textbar\quad \href{https://github.com/AndrewMasker/K-WM}{Code}
+\begin{itemize}[noitemsep, topsep=0pt, partopsep=0pt, parsep=0pt]
+    \item Designed an action-conditioned latent world model with a predict--correct (Bayes/Kalman filter) structure that keeps a persistent 32-token belief state for planning; built it in PyTorch on frozen DINOv2 features, with DINO-WM ported as a baseline and a shared CEM/MPC planner.
+
+    \item On fully observed Push-T (50 goals), matched DINO-WM's planning success (84\% open-loop; 86\% vs.\ 88\% MPC) while planning $\sim$28$\times$ faster with 39\% fewer parameters.
+\end{itemize}
+
+\vspace{12pt}
+
 \textbf{LMM Metal 3D Printer}, Personal Project \hfill 2026 -- Present
 \begin{itemize}[noitemsep, topsep=0pt, partopsep=0pt, parsep=0pt]
     \item Designing and building a low-cost Lithography-based Metal Manufacturing printer end to end: a three-axis machine in Onshape and a KiCad carrier PCB (Teensy 4.0, Raspberry Pi Zero W, stepper drivers, heaters, sensors), assembled and brought up by hand.
