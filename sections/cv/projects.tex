@@ -2,6 +2,19 @@
     \textbf{Projects}
 \end{center}
 \needspace{3\baselineskip}
+\textbf{Knowledge World Model (KWM)}, Independent Research \hfill 2026 -- Present\\
+\href{https://andrewmasker.com/projects/knowledge_world_model/}{Project page} \quad\textbar\quad \href{https://github.com/AndrewMasker/K-WM}{Code}
+\begin{itemize}[noitemsep, topsep=0pt, partopsep=0pt, parsep=0pt]
+    \item Designing an action-conditioned latent world model for robot planning with a predict--correct (Bayes/Kalman filter) structure: a predictor rolls a persistent set of knowledge tokens forward under candidate actions, and a corrector updates them with each new observation.
+
+    \item Implemented it in PyTorch on frozen DINOv2 visual features and robot proprioception; ported DINO-WM from its released code as a baseline and wrote a shared CEM/MPC planner so both models plan with identical search settings.
+
+    \item On fully observed Push-T (50 goals), matched DINO-WM's open-loop success (84\%) and came within one episode under MPC (86\% vs.\ 88\%), while planning $\sim$28$\times$ faster on an RTX 3060 with a 32-token state instead of 588 tokens and 39\% fewer trainable parameters.
+\end{itemize}
+
+\vspace{12pt}
+
+\needspace{3\baselineskip}
 \textbf{LMM Metal 3D Printer}, Personal Project \hfill 2026 -- Present
 \begin{itemize}[noitemsep, topsep=0pt, partopsep=0pt, parsep=0pt]
     \item Designing and building a low-cost Lithography-based Metal Manufacturing (LMM) printer: a top-down DLP machine that cures a heated slurry of metal powder in a wax and photopolymer binder layer by layer.
