@@ -7,7 +7,7 @@
 \begin{itemize}[noitemsep, topsep=0pt, partopsep=0pt, parsep=0pt]
     \item Designing an action-conditioned latent world model for robot planning with a predict--correct (Bayes/Kalman filter) structure: a predictor rolls a persistent set of knowledge tokens forward under candidate actions, and a corrector updates them with each new observation.
 
-    \item Implemented it in PyTorch on frozen DINOv2 visual features and robot proprioception; ported DINO-WM from its released code as a baseline and wrote a shared CEM/MPC planner so both models plan with identical search settings.
+    \item Implemented it in PyTorch on frozen DINOv2 visual features and robot proprioception; ported DINO-WM from its released code as a baseline and evaluated both models with a shared CEM/MPC planner under identical search settings.
 
     \item On fully observed Push-T (50 goals), matched DINO-WM's open-loop success (84\%) and came within one episode under MPC (86\% vs.\ 88\%), while planning $\sim$28$\times$ faster on an RTX 3060 with a 32-token state instead of 588 tokens and 39\% fewer trainable parameters.
 \end{itemize}
